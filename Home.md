@@ -14,6 +14,6 @@ O material é dividido em três partes:
 1. **Monitoramento**
 
 ## Referências:
-[Blog de AI](http://arquiteturadeinformacao.com/)
-[UX.Blog](http://www.uxdesign.blog.br/)
-[A Project Guide to UX Design](http://projectuxd.com/)
+* [Blog de AI](http://arquiteturadeinformacao.com/)
+* [UX.Blog](http://www.uxdesign.blog.br/)
+* [A Project Guide to UX Design](http://projectuxd.com/)
